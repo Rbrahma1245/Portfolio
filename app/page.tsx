@@ -103,7 +103,7 @@ export default function Home() {
           </p>
 
           <a
-            href="rbrahma1245@gmail.com"
+            href="mailto:rbrahma1245@gmail.com"
             className="inline-flex rounded-lg bg-cyan-500 px-6 py-3 text-sm font-semibold text-slate-950 transition hover:bg-cyan-400"
           >
             Contact Me
